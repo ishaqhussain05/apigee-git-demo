@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="1" name="git-demo_ishaq">
+  <DisplayName/>
+  <Description/>
+  <CreatedAt>1767608890597</CreatedAt>
+  <LastModifiedAt>1767608890597</LastModifiedAt>
+  <BasePaths>/git-mock</BasePaths>
+  <ProxyEndpoints>
+    <ProxyEndpoint>default</ProxyEndpoint>
+  </ProxyEndpoints>
+  <TargetEndpoints>
+    <TargetEndpoint>default</TargetEndpoint>
+  </TargetEndpoints>
+</APIProxy>
